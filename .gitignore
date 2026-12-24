@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+venv/
+env/
+.venv/
+
+# Environment variables and secrets
+.env
+.env.local
+.env.development
+.env.production
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Build files
+dist/
+build/
+
+# VS Code settings
+.vscode/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Log files
+*.log
+
+# Python testing cache
+.pytest_cache/
